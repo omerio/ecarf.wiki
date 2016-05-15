@@ -1,1 +1,1 @@
-Page 1
+[Getting Started](https://github.com/omerio/ecarf/wiki/Getting-Started)
